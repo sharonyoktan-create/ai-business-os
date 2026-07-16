@@ -1,0 +1,14 @@
+{
+  "name": "ai-business-os",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "build:web": "npm --workspace apps/web run build",
+    "dev:api": "python -m uvicorn services.api.app.main:app --reload --port 8000"
+  }
+}
